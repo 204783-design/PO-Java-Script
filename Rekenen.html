@@ -5,16 +5,20 @@
     <body>
         <script>
             // for loop berekenen prijs naar Rome (3 dagen)
-            // elke for-loop bevat 3 verschillende prijzen [goedkoop, gemiddeld, duur]
+            // elke lijst bevat 3 verschillende prijzen [goedkoop, gemiddeld, duur]
             let prijzenVervoer = [182, 353, 839];
             //prijzen voor vluchten retour amsterdam - rome
             let prijzenVerblijf = [162, 448, 3137];
             //prijzen [hostel, normaal hotel, luxer hotel]
             let prijzenEten = [105, 123, 271];
             //prijzen incl. ontbijt, lunch en diner
+
+            let soortPrijs = ["goedkope", "gemiddelde", "dure"]
+            //aangeven in console log wat voor soort prijs het is
             for(let i = 0; i <= 2; i++ ){
                 let totaalPrijs = prijzenVervoer[i] + prijzenVerblijf[i] + prijzenEten[i];
-            console.log("Je moet ongeveer "+ totaalPrijs + " euro sparen als je naar Rome wilt."
+                
+                console.log("Je moet ongeveer "+ totaalPrijs + " euro sparen als je voor een " + soortPrijs[i] + " prijs naar Rome wilt."
             );
         }
         </script>
