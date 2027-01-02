@@ -6,20 +6,20 @@
                 let land = prompt("Waar komt je huidige maat vandaan? Kies uit: EU, FR, GB of VS");
                 let maat = Number(prompt("Wat is je maat?"));
 
-                if (land="EU"){
+                if (land="EU"&&!isNaN(maat)){
                   let ItaliaanseMaat=maat+6;
                   alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
-                } else if (land="FR"){
+                } else if (land="FR"&&!isNaN(maat)){
                     let ItaliaanseMaat=maat+4;
                     alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
-                } else if (land="GB"){
+                } else if (land="GB"&&!isNaN(maat)){
                     let ItaliaanseMaat=maat+34;
                     alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
-                } else if (land= "VS"){
+                } else if (land= "VS"&&!isNaN(maat)){
                     let ItaliaanseMaat=maat+46;
                     alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
                 } else{
-                    alert("verkeerd land ingevoerd!")
+                    alert("verkeerde land of maat ingevoerd!")
                 }
 
                 // De maten heb ik van https://bendelli.nl/italiaanse-maten/ gehaald.
@@ -28,6 +28,12 @@
             }
 
             OmzettenMaten();
+            /*
+             Voor deze code heb ik veel gebruik gemaakt van W3 Schools met name for de if statement:
+             https://www.w3schools.com/js/js_if_else.asp
+             Ook heb ik nog informatie gehaald van deze site:
+             https://www.geeksforgeeks.org/javascript/number-validation-in-javascript/
+            */
         </script>
     </body>
 </html>
