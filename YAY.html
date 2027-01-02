@@ -3,8 +3,28 @@
     <body>
         <script>
             function OmzettenMaten(){
-                let land = prompt("Waar komt je huidige maat vandaan? Kies uit: EU, FR, GB, VS of Internationaal.");
-                let maat = prompt("Wat is je maat?");
+                let land = prompt("Waar komt je huidige maat vandaan? Kies uit: EU, FR, GB of VS");
+                let maat = Number(prompt("Wat is je maat?"));
+
+                if (land="EU"){
+                  let ItaliaanseMaat=maat+6;
+                  alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
+                } else if (land="FR"){
+                    let ItaliaanseMaat=maat+4;
+                    alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
+                } else if (land="GB"){
+                    let ItaliaanseMaat=maat+34;
+                    alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
+                } else if (land= "VS"){
+                    let ItaliaanseMaat=maat+46;
+                    alert("Uw Italiaanse maat is: "+ ItaliaanseMaat);
+                } else{
+                    alert("verkeerd land ingevoerd!")
+                }
+
+                // De maten heb ik van https://bendelli.nl/italiaanse-maten/ gehaald.
+            
+
             }
 
             OmzettenMaten();
